@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Action Figure Autowash | Mint-Condition Cleaning</title>
+    
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Load Google Font (Inter) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Custom Tailwind Configuration (optional, for font) -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                },
+            }
+        }
+    </script>
+    
+    <!-- Custom Styles for smooth scroll -->
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800 antialiased">
+
+    <!-- Header / Navigation -->
+    <nav class="bg-indigo-800 text-white sticky top-0 z-50 shadow-lg">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center">
+                    <span class="text-2xl font-bold">Action Figure Autowash</span>
+                </div>
+                
+                <!-- Navigation Links -->
+                <div class="hidden sm:ml-6 sm:flex sm:space-x-8">
+                    <a href="#services" class="text-gray-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium">Services</a>
+                    <a href="#gallery" class="text-gray-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium">Gallery</a>
+                    <a href="#pricing" class="text-gray-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium">Pricing</a>
+                </div>
+                
+                <!-- CTA Button -->
+                <div class="flex items-center">
+                    <a href="#contact" class="bg-teal-500 hover:bg-teal-600 text-white px-4 py-2 rounded-full text-sm font-semibold transition duration-300 ease-in-out">
+                        Get a Quote
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content Area -->
+    <main>
+
+        <!-- Hero Section -->
+        <header class="bg-white shadow-md">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-32 text-center">
+                <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold text-gray-900 leading-tight mb-4">
+                    Your Figures. <span class="text-teal-500">Mint Condition.</span>
+                </h1>
+                <p class="text-lg sm:text-xl md:text-2xl text-gray-600 max-w-3xl mx-auto mb-8">
+                    We give your 1:12 scale heroes the 1:1 scale clean they deserve. Professional, paint-safe cleaning for collectors.
+                </p>
+                <a href="#services" class="bg-teal-500 hover:bg-teal-600 text-white px-8 py-3 rounded-full font-bold text-lg transition duration-300 ease-in-out">
+                    Learn How It Works
+                </a>
+            </div>
+        </header>
+
+        <!-- Services / How It Works -->
+        <section id="services" class="py-20 bg-gray-50">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">Our 3-Step "Hero Wash"</h2>
+                    <p class="text-lg text-gray-600 max-w-2xl mx-auto">We treat every figure like a centerpiece for our own collection.</p>
+                </div>
+                
+                <div class="grid md:grid-cols-3 gap-8 text-center">
+                    <!-- Step 1 -->
+                    <div class="bg-white p-8 rounded-2xl shadow-lg transition-transform transform hover:scale-105 duration-300">
+                        <div class="flex items-center justify-center bg-teal-100 rounded-full h-16 w-16 mx-auto mb-6">
+                            <!-- Simple SVG Icon: Water Droplet -->
+                            <svg class="h-8 w-8 text-teal-500" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 2C8.13 2 5 5.13 5 9c0 4.25 7 13 7 13s7-8.75 7-13c0-3.87-3.13-7-7-7z" />
+                            </svg>
+                        </div>
+                        <h3 class="text-2xl font-semibold text-gray-900 mb-3">Gentle Soak</h3>
+                        <p class="text-gray-600">
+                            A pre-soak in our proprietary, paint-safe solution to loosen shelf dust, grime, and battlefield residue.
+                        </p>
+                    </div>
+                    
+                    <!-- Step 2 -->
+                    <div class="bg-white p-8 rounded-2xl shadow-lg transition-transform transform hover:scale-105 duration-300">
+                        <div class="flex items-center justify-center bg-teal-100 rounded-full h-16 w-16 mx-auto mb-6">
+                            <!-- Simple SVG Icon: Brush -->
+                            <svg class="h-8 w-8 text-teal-500" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.536L15.232 5.232z" />
+                            </svg>
+                        </div>
+                        <h3 class="text-2xl font-semibold text-gray-900 mb-3">Detail Scrub</h3>
+                        <p class="text-gray-600">
+                            Soft-bristle brushes and precision tools get into every joint, crease, and accessory port. No detail is too small.
+                        </p>
+                    </div>
+                    
+                    <!-- Step 3 -->
+                    <div class="bg-white p-8 rounded-2xl shadow-lg transition-transform transform hover:scale-105 duration-300">
+                        <div class="flex items-center justify-center bg-teal-100 rounded-full h-16 w-16 mx-auto mb-6">
+                            <!-- Simple SVG Icon: Sparkle -->
+                            <svg class="h-8 w-8 text-teal-500" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6.343 17.657l-2.828 2.828m11.314-2.828l2.828 2.828M12 21v-4m-6.343-11.314L2.828 6.857m11.314 2.829l2.828-2.829M12 3v4m0 14v-4m6.343-11.314l-2.828 2.829M7.857 6.857L5.029 9.686m11.314 2.828l2.828 2.829M12 12a3 3 0 100-6 3 3 0 000 6z" />
+                            </svg>
+                        </div>
+                        <h3 class="text-2xl font-semibold text-gray-900 mb-3">Air Dry & Polish</h3>
+                        <p class="text-gray-600">
+                            A lint-free air dry to protect joints, followed by a light polish on any armor, visors, or accessories.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery -->
+        <section id="gallery" class="py-20 bg-white">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">From Grimy to Glorious</h2>
+                    <p class="text-lg text-gray-600 max-w-2xl mx-auto">Seeing is believing. Check out our recent restorations.</p>
+                </div>
+                
+                <!-- Placeholder Images. Replace with your own! -->
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="relative rounded-2xl shadow-lg overflow-hidden">
+                        <img src="https://placehold.co/600x400/333333/aaaaaa?text=Before:+Dusty+Vader" alt="Dusty action figure" class="w-full h-full object-cover">
+                        <div class="absolute bottom-0 left-0 bg-black bg-opacity-50 text-white p-4 w-full">
+                            <h4 class="font-bold text-lg">Before</h4>
+                        </div>
+                    </div>
+                    <div class="relative rounded-2xl shadow-lg overflow-hidden">
+                        <img src="https://placehold.co/600x400/508bc9/ffffff?text=The+Cleaning+Process" alt="Action figure being cleaned" class="w-full h-full object-cover">
+                        <div class="absolute bottom-0 left-0 bg-black bg-opacity-50 text-white p-4 w-full">
+                            <h4 class="font-bold text-lg">In Process</h4>
+                        </div>
+                    </div>
+                    <div class="relative rounded-2xl shadow-lg overflow-hidden">
+                        <img src="https://placehold.co/600x400/ffffff/333333?text=After:+Shiny+Vader" alt="Clean action figure" class="w-full h-full object-cover">
+                        <div class="absolute bottom-0 left-0 bg-black bg-opacity-50 text-white p-4 w-full">
+                            <h4 class="font-bold text-lg">After</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing -->
+        <section id="pricing" class="py-20 bg-gray-50">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">Simple, Transparent Pricing</h2>
+                    <p class="text-lg text-gray-600 max-w-2xl mx-auto">No hidden fees. Just a sparkling clean collection.</p>
+                </div>
+                
+                <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                    <!-- Standard Figure -->
+                    <div class="bg-white p-8 rounded-2xl shadow-lg border-t-4 border-teal-500 flex flex-col">
+                        <h3 class="text-2xl font-semibold text-gray-900 mb-4">Collector's Clean</h3>
+                        <p class="text-gray-600 mb-6 flex-grow">Perfect for individual heroes, villains, and army builders.</p>
+                        <div class="text-4xl font-extrabold text-gray-900 mb-6">
+                            $10 <span class="text-lg font-normal text-gray-500">/ figure</span>
+                        </div>
+                        <ul class="space-y-2 text-gray-600 mb-8">
+                            <li class="flex items-center">
+                                <svg class="h-6 w-6 text-green-500 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                                Full 3-Step "Hero Wash"
+                            </li>
+                            <li class="flex items-center">
+                                <svg class="h-6 w-6 text-green-500 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                                Paint-Safe Guarantee
+                            </li>
+                            <li class="flex items-center">
+                                <svg class="h-6 w-6 text-green-500 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                                Accessory & Weapon Cleaning
+                            </li>
+                        </ul>
+                        <a href="#contact" class="w-full text-center bg-teal-500 hover:bg-teal-600 text-white px-6 py-3 rounded-lg font-semibold transition duration-300">
+                            Book a Clean
+                        </a>
+                    </div>
+                    
+                    <!-- Bulk / Platoon -->
+                    <div class="bg-white p-8 rounded-2xl shadow-lg border-t-4 border-indigo-500 flex flex-col">
+                        <h3 class="text-2xl font-semibold text-gray-900 mb-4">Platoon Wash</h3>
+                        <p class="text-gray-600 mb-6 flex-grow">Have a squad or a whole detolf shelf? Get a bulk discount.</p>
+                        <div class="text-4xl font-extrabold text-gray-900 mb-6">
+                            $75 <span class="text-lg font-normal text-gray-500">/ 10 figures</span>
+                        </div>
+                        <ul class="space-y-2 text-gray-600 mb-8">
+                            <li class="flex items-center">
+                                <svg class="h-6 w-6 text-green-500 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                                All Collector's Clean features
+                            </li>
+                            <li class="flex items-center">
+                                <svg class="h-6 w-6 text-green-500 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                                25% Bulk Discount
+                            </li>
+                            <li class="flex items-center">
+                                <svg class="h-6 w-6 text-green-500 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                                Priority Service
+                            </li>
+                        </ul>
+                        <a href="#contact" class="w-full text-center bg-indigo-600 hover:bg-indigo-700 text-white px-6 py-3 rounded-lg font-semibold transition duration-300">
+                            Book a Platoon
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-20 bg-indigo-800 text-white">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-3xl sm:text-4xl font-bold mb-6">Restore Your Collection Today</h2>
+                <p class="text-xl text-gray-300 max-w-2xl mx-auto mb-10">
+                    Ready to get started? Send us an email with details about your collection, and we'll send you a custom quote and shipping instructions.
+                </p>
+                <!-- 
+                    This is a mailto link, the simplest way to get contact on a static site. 
+                    Replace "hello@yourstartup.com" with your actual email.
+                -->
+                <a href="mailto:hello@actionfigureautowash.com" class="bg-teal-500 hover:bg-teal-600 text-white px-10 py-4 rounded-full font-bold text-lg transition duration-300 ease-in-out">
+                    Email: hello@actionfigureautowash.com
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-indigo-700 text-gray-300 py-10">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p>&copy; 2025 Action Figure Autowash. All Rights Reserved.</p>
+            <p class="text-sm mt-2">
+                Not affiliated with Hasbro, Mattel, McFarlane Toys, or any official brands. We just really love clean toys.
+            </p>
+            <!-- Add social links here if you have them -->
+            <!-- 
+            <div class="flex justify-center space-x-6 mt-4">
+                <a href="#" class="text-gray-400 hover:text-white">Instagram</a>
+                <a href="#" class="text-gray-400 hover:text-white">Twitter</a>
+            </div> 
+            -->
+        </div>
+    </footer>
+
+</body>
+</html>
